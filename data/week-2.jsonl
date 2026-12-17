@@ -1,0 +1,10 @@
+{"line_id":"TX-2001","order_id":"00017","kind":"sale","cents":31000}
+{"line_id":"TX-2002","order_id":"00023","kind":"sale","cents":24000}
+{"line_id":"TX-2003","order_id":"00031","kind":"sale","cents":17500}
+{"line_id":"TX-2004","order_id":"00042","kind":"sale","cents":16000}
+{"line_id":"TX-2005","order_id":"00056","kind":"sale","cents":13500}
+{"line_id":"TX-2006","order_id":"00060","kind":"sale","cents":11000}
+{"line_id":"TX-2007","order_id":"00091","kind":"sale","cents":8500}
+{"line_id":"TX-2008","order_id":"00080","kind":"sale","cents":3500}
+{"line_id":"TX-2009","order_id":"00042","kind":"credit","cents":-2500}
+{"line_id":"TX-2010","order_id":"00095","kind":"sale","cents":2500}
