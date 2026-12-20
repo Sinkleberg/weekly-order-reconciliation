@@ -1,5 +1,7 @@
 # Weekly order reconciliation
 
+![Two fictional weekly order exports have the same $1,250.00 total while their reconciliation finds four order exceptions.](evidence/cover.png)
+
 Two fictional weekly exports each net to **$1,250.00**. The order comparison finds four exceptions that a check of the grand totals would miss. Order **00042** includes a late **$25.00 credit**. The report opens that credit at **week-2.jsonl:9**.
 
 [Open the offline report](reconciliation.html) · [View the before-and-after image](before-after.png)
